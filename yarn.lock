@@ -3244,9 +3244,10 @@ eosjs-api@7.0.4:
     camel-case "^3.0.0"
     isomorphic-fetch "^2.2.1"
 
-"eosjs-api@git+https://github.com/eosforce/eosjs-api.git#faea748":
+"eosjs-api@git+https://github.com/eosforce/eosjs-api#faea748":
   version "6.2.1"
-  resolved "git+https://github.com/eosforce/eosjs-api.git#faea748329e316110513debcdcaa7ffd4873268f"
+  uid faea748329e316110513debcdcaa7ffd4873268f
+  resolved "git+https://github.com/eosforce/eosjs-api#faea748329e316110513debcdcaa7ffd4873268f"
   dependencies:
     camel-case "^3.0.0"
     isomorphic-fetch "^2.2.1"
@@ -3962,8 +3963,8 @@ find-up@^2.0.0, find-up@^2.1.0:
     locate-path "^2.0.0"
 
 flat@^4.1.0:
-  version "4.1.0"
-  resolved "https://registry.yarnpkg.com/flat/-/flat-4.1.0.tgz#090bec8b05e39cba309747f1d588f04dbaf98db2"
+  version "4.1.1"
+  resolved "https://registry.yarnpkg.com/flat/-/flat-4.1.1.tgz#a392059cc382881ff98642f5da4dde0a959f309b"
   dependencies:
     is-buffer "~2.0.3"
 
