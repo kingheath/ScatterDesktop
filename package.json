@@ -109,7 +109,7 @@
     "url-loader": "^1.1.2",
     "v-tooltip": "^2.0.0-rc.33",
     "vue": "^2.6.10",
-    "vue-loader": "^13.7.3",
+    "vue-loader": "^17.4.2",
     "vue-qrcode-reader": "^1.2.2",
     "vue-router": "^3.0.1",
     "vue-style-loader": "^3.0.1",
